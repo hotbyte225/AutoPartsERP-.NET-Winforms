@@ -1,6 +1,6 @@
 ﻿namespace AutoPartsERP
 {
-    partial class Main
+    partial class Products
     {
         /// <summary>
         /// Required designer variable.
@@ -28,12 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Main";
+            label1 = new Label();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 20F);
+            label1.Location = new Point(43, 45);
+            label1.Name = "label1";
+            label1.Size = new Size(120, 37);
+            label1.TabIndex = 0;
+            label1.Text = "Products";
+            // 
+            // Products
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1094, 510);
+            Controls.Add(label1);
+            Name = "Products";
+            Text = "Products";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Label label1;
     }
 }

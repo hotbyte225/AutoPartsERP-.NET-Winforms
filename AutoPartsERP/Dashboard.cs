@@ -8,9 +8,9 @@ using System.Windows.Forms;
 
 namespace AutoPartsERP
 {
-    public partial class Main : Form
+    public partial class Dashboard : Form
     {
-        public Main()
+        public Dashboard()
         {
             InitializeComponent();
         }

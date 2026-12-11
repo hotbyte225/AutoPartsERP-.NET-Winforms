@@ -20,7 +20,7 @@ namespace AutoPartsERP
             if(username.Text == login_username && password.Text == login_password)
             {
                 this.Hide();
-                Main main = new Main();
+                Home main = new Home();
                 
                 main.Show();
                 
